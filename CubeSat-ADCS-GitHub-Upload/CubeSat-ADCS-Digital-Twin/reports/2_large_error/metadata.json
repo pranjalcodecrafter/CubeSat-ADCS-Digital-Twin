@@ -1,0 +1,103 @@
+{
+  "created_utc": "2026-12-28T11:44:46.575631+00:00",
+  "timestep_s": 0.02,
+  "samples": 4500,
+  "simulated": true,
+  "config": {
+    "satellite": {
+      "mass_body_kg": 3.8,
+      "dimensions_m": [
+        0.1,
+        0.1,
+        0.34
+      ],
+      "point_masses": [
+        {
+          "kg": 0.1,
+          "pos_m": [
+            0.03,
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "kg": 0.1,
+          "pos_m": [
+            -0.02,
+            0.03,
+            -0.12
+          ]
+        }
+      ],
+      "wheel": {
+        "inertia_kgm2": 2e-05,
+        "max_rpm": 6000,
+        "max_torque_nm": 0.002
+      }
+    },
+    "sensors": {
+      "gyro": {
+        "noise_std": 0.002,
+        "bias": [
+          0.004,
+          -0.003,
+          0.002
+        ],
+        "bias_walk": 2e-05,
+        "rate_hz": 50,
+        "saturation": 4.0
+      },
+      "accelerometer": {
+        "noise_std": 0.05,
+        "bias": [
+          0.01,
+          -0.01,
+          0.015
+        ],
+        "rate_hz": 10,
+        "lab_reference_mode": true
+      },
+      "magnetometer": {
+        "noise_std": 4e-07,
+        "bias": [
+          2e-07,
+          -1e-07,
+          1e-07
+        ],
+        "rate_hz": 10
+      },
+      "field_inertial_T": [
+        2e-05,
+        5e-06,
+        -4e-05
+      ],
+      "gravity_reference_ms2": [
+        0.0,
+        0.0,
+        9.81
+      ]
+    },
+    "controller": {
+      "natural_freq_rad_s": 0.3,
+      "damping": 0.9,
+      "max_slew_rad_s": 0.1,
+      "dt_s": 0.02
+    },
+    "initial_rpy_deg": [
+      150,
+      40,
+      -120
+    ],
+    "target_rpy_deg": [
+      0,
+      0,
+      0
+    ],
+    "estimator": "ekf",
+    "controller_enabled": true,
+    "ki": 0.0,
+    "seed": 0,
+    "noise_scale": 1.0,
+    "gyro_bias_extra": 0.0
+  }
+}

@@ -1,0 +1,1 @@
+{ "natural_freq_rad_s": 0.3, "damping": 0.9, "max_slew_rad_s": 0.1, "dt_s": 0.02 }

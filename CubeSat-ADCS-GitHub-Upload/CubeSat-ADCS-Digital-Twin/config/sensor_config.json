@@ -1,0 +1,7 @@
+{
+  "gyro": {"noise_std": 0.002, "bias": [0.004, -0.003, 0.002], "bias_walk": 2e-5, "rate_hz": 50, "saturation": 4.0},
+  "accelerometer": {"noise_std": 0.05, "bias": [0.01, -0.01, 0.015], "rate_hz": 10, "lab_reference_mode": true},
+  "magnetometer": {"noise_std": 4e-7, "bias": [2e-7, -1e-7, 1e-7], "rate_hz": 10},
+  "field_inertial_T": [2.0e-5, 5.0e-6, -4.0e-5],
+  "gravity_reference_ms2": [0.0, 0.0, 9.81]
+}

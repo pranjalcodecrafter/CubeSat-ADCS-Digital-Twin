@@ -1,0 +1,6 @@
+{
+  "mass_body_kg": 3.8,
+  "dimensions_m": [0.10, 0.10, 0.34],
+  "point_masses": [{"kg": 0.1, "pos_m": [0.03, 0.02, 0.10]}, {"kg": 0.1, "pos_m": [-0.02, 0.03, -0.12]}],
+  "wheel": {"inertia_kgm2": 2.0e-5, "max_rpm": 6000, "max_torque_nm": 0.002}
+}

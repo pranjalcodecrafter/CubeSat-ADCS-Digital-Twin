@@ -1,0 +1,12 @@
+- initial_error_deg: 59.99999999999999
+- final_error_deg: 49.91059175817384
+- rms_error_deg: 55.19446718298244
+- max_error_deg: 59.99999999999999
+- settling_time_s: None
+- max_error_after_first_entry_deg: None
+- steady_state_error_deg: 50.48121699581175
+- max_rate_dps: 0.39262863608672793
+- max_wheel_rpm: 6000.011342610937
+- max_torque_mNm: 2.0
+- estimation_rms_deg: 0.7888032560549382
+- gyro_error_rms_rad_s: 0.006445086520617602
